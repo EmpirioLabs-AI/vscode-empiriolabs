@@ -120,11 +120,11 @@
 	},
 	"overrides": {
 		"@vscode/vsce": {
-			"minimatch": "^11.0.25"
+			"minimatch": "^11.0.33"
 		},
 		"mocha": {
 			"glob": "^15.0.14",
-			"minimatch": "^11.0.25"
+			"minimatch": "^11.0.33"
 		}
 	}
 }
